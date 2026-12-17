@@ -10,6 +10,10 @@ Search with `uv run main.py search "<query>"`. Page markers look like `<!-- page
 - `9-axis/ICM-20948-EVB-appnote.md`
 - `9-axis/ICM-20948-datasheet.md`
 
+## battery-cell
+
+- `battery-cell/Tenergy-30005-0-18650.md`
+
 ## battery-charger
 
 - `battery-charger/MP2672AGD.md`
